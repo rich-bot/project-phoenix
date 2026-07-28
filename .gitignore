@@ -1,0 +1,53 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.python-version
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# JavaScript / Vue
+node_modules/
+.npm/
+.pnpm-store/
+.yarn/
+.vite/
+.nuxt/
+.output/
+coverage/
+
+# Java
+.gradle/
+target/
+*.class
+
+# IDEs and operating systems
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.iml
+.DS_Store
+Thumbs.db
+
+# Runtime data
+*.log
+logs/
+tmp/
+uploads/
+data/
